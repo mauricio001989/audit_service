@@ -1,0 +1,6 @@
+# bin/workers
+#!/usr/bin/env bash
+set -e
+
+echo "Starting Audit Service Workers..."
+bundle exec rails runner "PayloadConsumer.start"
