@@ -24,7 +24,7 @@ source "https://rubygems.org"
 gem 'active_model_serializers'                      # Serializers for JSON APIs
 gem 'mongoid', '~> 9.0'                             # Use mongo as the database
 gem 'puma', '>= 5.0'                                # Web server
-gem 'rails', '~> 8.0.3'                             # Rails framework
+gem 'rails', '~> 8.1.1'                             # Rails framework
 gem 'tzinfo-data', platforms: %i[ windows jruby ]   # Timezone support for Windows/JRuby
 
 # ==============================================================================================
